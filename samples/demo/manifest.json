@@ -1,0 +1,20 @@
+[
+  {
+    "file": "approved-security-policy.pdf",
+    "pages": 2,
+    "bytes": 4503,
+    "sha256": "f310ad5273da4089ecb1d98c034fa9d74993553795d9f324e25c474107fe102f"
+  },
+  {
+    "file": "proposed-security-revision.pdf",
+    "pages": 1,
+    "bytes": 2942,
+    "sha256": "fb09573f71891aa963e885a049391c75ca334395189680466d4ec24a08afa949"
+  },
+  {
+    "file": "operations-notes.pdf",
+    "pages": 1,
+    "bytes": 2939,
+    "sha256": "f6caddfca057efb5d4580a8b24f73669b091c0ba71952df3b56243adc291704f"
+  }
+]

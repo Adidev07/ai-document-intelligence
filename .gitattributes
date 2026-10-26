@@ -1,0 +1,9 @@
+* text=auto
+
+# Preserve byte-level evaluation evidence and its recorded SHA-256 hashes.
+evaluation/baseline/*.py -text
+evaluation/*results.json -text
+samples/demo/manifest.json -text
+*.pdf binary
+*.jpg binary
+*.png binary

@@ -1,0 +1,79 @@
+{
+  "mode": "offline lexical fixture; no real LLM",
+  "cases": [
+    {
+      "id": "explicit",
+      "precision_at_3": 0.3333333333333333,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "insufficient_match": true,
+      "retrieved": [
+        "policy:1"
+      ]
+    },
+    {
+      "id": "two-pages",
+      "precision_at_3": 0.6666666666666666,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "insufficient_match": true,
+      "retrieved": [
+        "policy:2",
+        "revision:1",
+        "policy:1"
+      ]
+    },
+    {
+      "id": "comparison",
+      "precision_at_3": 1.0,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "insufficient_match": true,
+      "retrieved": [
+        "revision:1",
+        "policy:2",
+        "policy:1"
+      ]
+    },
+    {
+      "id": "absent",
+      "precision_at_3": 0.0,
+      "recall_at_3": null,
+      "mrr": 0,
+      "insufficient_match": false,
+      "retrieved": [
+        "policy:1"
+      ]
+    },
+    {
+      "id": "false-assumption",
+      "precision_at_3": 0.6666666666666666,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "insufficient_match": true,
+      "retrieved": [
+        "policy:2",
+        "revision:1"
+      ]
+    },
+    {
+      "id": "ambiguous",
+      "precision_at_3": 0.6666666666666666,
+      "recall_at_3": 1.0,
+      "mrr": 1.0,
+      "insufficient_match": true,
+      "retrieved": [
+        "policy:2",
+        "revision:1"
+      ]
+    }
+  ],
+  "mean_precision_at_3": 0.5555555555555555,
+  "mean_recall_at_3": 1.0,
+  "mean_reciprocal_rank": 0.8333333333333334,
+  "empty_retrieval_match_rate": 0.8333333333333334,
+  "latency_ms": 3972,
+  "citation_faithfulness": "not evaluated: requires human review",
+  "answer_correctness": "not evaluated: requires real model and human reference review",
+  "token_usage": null
+}
